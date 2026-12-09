@@ -1,5 +1,5 @@
 # Imagen endurecida: base fija, usuario sin privilegios, sin debug, servidor WSGI de produccion
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     DATABASE=/app/data/securedev.db METRICS_PORT=9102
